@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 60" width="200" height="60">
+  <!-- Logo Mark -->
+  <circle cx="30" cy="30" r="25" fill="#FF6B35"/>
+  <path d="M20 35 L30 20 L40 35 Z" fill="white"/>
+  
+  <!-- Logo Text -->
+  <text x="65" y="38" font-family="Inter, -apple-system, BlinkMacSystemFont, sans-serif" font-size="24" font-weight="700" fill="#1A1A1A">
+    Blung Studio
+  </text>
+</svg>
